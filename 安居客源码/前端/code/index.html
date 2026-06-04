@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link href="css/index2.css" rel="stylesheet" type="text/css">
+    <script src="plugin/vue/vue3.js" type="text/javascript"></script>
+    <script src="plugin/axios/axios.min.js" type="text/javascript"></script>
+    <script src="api/axios-config.js" type="text/javascript"></script>
+    <script src="api/api.js" type="text/javascript"></script>
+    <script src="plugin/jquery/jquery.min.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <div id="header">
+            <div></div>
+            <div id="title">基于大数据的重庆房源数据分析可视化系统</div>
+            <div id="time-display">{{message}}</div>
+        </div>
+        <div id="global-contains">
+            <div class="flex-30">
+                <div class="h-50" id="chart4"></div>
+                <div class="h-50" id="chart6"></div>
+            </div>
+            <div class="flex-40">
+                <div class="h-34 container" id="chart3"></div>
+                <div class="h-66" id="chart5"></div>
+            </div>
+            <div class="flex-30">
+                <div class="h-50" id="chart2"></div>
+                <div class="h-50" id="pie2"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        const app = Vue.createApp({
+            data() {
+                return {
+                    message: ''
+                };
+            },
+            mounted() {
+                setInterval(this.updateTime, 1000);
+            },
+            methods: {
+                updateTime() {
+                    // const timeDisplay = document.getElementById('time-display');
+                    const now = new Date();
+                    const year = now.getFullYear();
+                    const month = (now.getMonth() + 1).toString().padStart(2, '0');
+                    const day = now.getDate().toString().padStart(2, '0');
+                    const hours = now.getHours().toString().padStart(2, '0');
+                    const minutes = now.getMinutes().toString().padStart(2, '0');
+                    const seconds = now.getSeconds().toString().padStart(2, '0');
+
+                    this.message = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+                }
+
+            }
+        });
+
+        app.mount('#app');
+    </script>
+
+    <script src="plugin/echarts/echarts.min.js"></script>
+    <script src="js/chart1.js"></script>
+    <script src="js/chart2.js"></script>
+    <script src="js/chart3.js"></script>
+    <script src="js/chart4.js"></script>
+    <script src="js/chart5.js"></script>
+    <script src="js/chart6.js"></script>
+    <script src="js/chart62.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,5 @@
+create 'anjuke_tbs','property'
+
+sqoop import --connect jdbc:mysql://192.168.10.50:3306/data --username root --password 123456 \
+--table anjuke_tbs --hbase-table anjuke_tbs \
+--column-family property --hbase-create-table --split-by id --hbase-row-key id

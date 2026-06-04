@@ -1,0 +1,113 @@
+#app {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+body,
+#div {
+    margin: 0;
+    padding: 0;
+    /* background-color: #142037; */
+    background-image: url("/img/mybg.png");
+}
+
+#header {
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 30px;
+    display: flex;
+    /*左中右布局*/
+    flex-direction: row;
+    justify-content: space-between;
+    /* border-bottom: 1px solid #e6e6e6; */
+}
+
+#title,
+#time-display {
+    height: 30px;
+    /*文字水平居中*/
+    text-align: center;
+    /*文字垂直居中*/
+    line-height: 30px;
+}
+
+#title {
+    font-weight: bold;
+    color: #f6f6f6;
+    margin-left: 100px;
+}
+
+#time-display {
+    color: #f6f6f6;
+}
+
+#global-contains {
+    height: calc(100vh - 30px);
+    display: flex;
+    justify-self: space-between;
+}
+
+.flex-30 {
+    flex: 0 1 30%;
+    height: 100%;
+    /* border-left: 1px solid #eee; */
+}
+
+.flex-40{
+    flex: 0 1 40%;
+    height: 100%;
+    /* border-left: 1px solid #eee; */
+}
+
+.h-34 {
+    height: 34%;
+    /* border-bottom: 1px solid #eee; */
+}
+
+.h-33 {
+    height: calc(100% / 3);
+    /* border-bottom: 1px solid #eee; */
+}
+
+.h-50 {
+    height: 50%;
+    /* border-bottom: 1px solid #eee; */
+}
+
+.h-66 {
+    height: 66%;
+    /* border-bottom: 1px solid #eee; */
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 10px;
+}
+
+.data-card {
+    height: 18%;
+    width: 20%;
+    /* border: 1px solid #465698; */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.12);
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0054ce;
+}
+
+.name {
+    font-size: 12px;
+    font-weight: bold;
+    color: #c6c6c6;
+}

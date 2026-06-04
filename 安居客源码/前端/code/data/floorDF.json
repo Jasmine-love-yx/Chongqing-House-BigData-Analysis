@@ -1,0 +1,51 @@
+[{
+    "floor": "高层",
+    "count": 11432,
+    "avg_total_price": 99.12,
+    "avg_unit_price": 9976.81
+}, {
+    "floor": "中层",
+    "count": 11000,
+    "avg_total_price": 97.68,
+    "avg_unit_price": 9940.07
+}, {
+    "floor": "低层",
+    "count": 9850,
+    "avg_total_price": 100.56,
+    "avg_unit_price": 10102.68
+}, {
+    "floor": "未知",
+    "count": 772,
+    "avg_total_price": 129.88,
+    "avg_unit_price": 14016.18
+}, {
+    "floor": "共4层",
+    "count": 284,
+    "avg_total_price": 114.06,
+    "avg_unit_price": 8833.22
+}, {
+    "floor": "共5层",
+    "count": 267,
+    "avg_total_price": 129.41,
+    "avg_unit_price": 9722.3
+}, {
+    "floor": "共3层",
+    "count": 209,
+    "avg_total_price": 193.33,
+    "avg_unit_price": 11286.07
+}, {
+    "floor": "共2层",
+    "count": 128,
+    "avg_total_price": 155.36,
+    "avg_unit_price": 11739.59
+}, {
+    "floor": "共1层",
+    "count": 57,
+    "avg_total_price": 287.48,
+    "avg_unit_price": 13002.98
+}, {
+    "floor": "地下",
+    "count": 35,
+    "avg_total_price": 111.48,
+    "avg_unit_price": 9055.74
+}]

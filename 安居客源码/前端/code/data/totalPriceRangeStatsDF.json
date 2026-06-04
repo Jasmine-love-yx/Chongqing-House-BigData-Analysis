@@ -1,0 +1,19 @@
+[{
+    "total_price_range": "400-500",
+    "count": 31
+}, {
+    "total_price_range": "300-400",
+    "count": 90
+}, {
+    "total_price_range": "100-200",
+    "count": 17658
+}, {
+    "total_price_range": "200-300",
+    "count": 308
+}, {
+    "total_price_range": "500+",
+    "count": 42
+}, {
+    "total_price_range": "0-100",
+    "count": 15905
+}]
